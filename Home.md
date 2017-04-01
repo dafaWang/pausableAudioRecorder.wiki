@@ -1,3 +1,4 @@
+
 # PausableAudioRecorder-Android
 
 
@@ -13,7 +14,7 @@
 3.FileUtils中添加了wav格式转amr格式方法
 
 ## 使用:
-直接下载lib包
+
 
 
 
