@@ -1,4 +1,3 @@
-
 # PausableAudioRecorder-Android
 
 
@@ -14,6 +13,40 @@
 3.FileUtils中添加了wav格式转amr格式方法
 
 ## 使用:
+[直接下载jar包](https://github.com/dafaWang/pausableAudioRecorder/releases/download/1.0/pausableAudioRecorder.jar)
+
+或者clone下来项目直接做修改
+
+//设置pcm临时文件路径
+
+
+    if (mAudioRecorder.getStatus() == AudioRecorder.Status.STATUS_NO_READY) {
+                        //初始化录音
+
+        tempAudioPath = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
+
+        mAudioRecorder.createDefaultAudio(tempAudioPath);
+
+    }
+
+
+
+//临时文件转换wav格式音频文件
+
+
+     mAudioPath = FileUtils.getWavFileAbsolutePath(tempAudioPath);
+
+
+
+//wav格式文件转amr格式文件
+
+
+     armFilePath = new File(mAudioPath.replace(".wav", ".amr"));
+
+     FileUtils.systemWav2Amr(mAudioPath,armFilePath.getAbsolutePath());
+
+
+qq:245258365
 
 
 
